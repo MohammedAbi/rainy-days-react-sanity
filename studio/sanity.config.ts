@@ -17,7 +17,7 @@ export default defineConfig({
   name: 'default',
   title: 'studio',
 
-  projectId: 'z23b5m4k',
+  projectId: '6teecyf8',
   dataset: 'production',
 
   plugins: [
